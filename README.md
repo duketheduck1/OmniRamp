@@ -3,6 +3,8 @@
 ## Overview
 OmniRamp is a unified off-ramp and asset bridge aggregator designed to make crypto-to-fiat conversion seamless across multiple blockchains. It aggregates bridge, DEX, and off-ramp APIs so users can swap, bridge, and off-ramp in a single pipeline.
 
+[![View OmniRamp Presentation]](https://www.canva.com/design/DAG3SekLHes/view?utm_content=DAG3SekLHes&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
+
 ## Why OmniRamp Exists
 Problem:
 - Off-ramping is fragmented across chains and services.
